@@ -43,7 +43,7 @@ export default function AboutSection() {
         </h2>
       </div>
 
-      <div 
+      <div
         className="container"
         style={{
           display: 'grid',
@@ -59,13 +59,13 @@ export default function AboutSection() {
           className={`reveal-slide-left ${isProfileRevealed ? 'revealed' : ''}`}
         >
 
-          <h3 
-            style={{ 
-              fontSize: '1.25rem', 
-              color: '#FFF', 
-              fontWeight: 800, 
+          <h3
+            style={{
+              fontSize: '1.25rem',
+              color: '#FFF',
+              fontWeight: 800,
               marginBottom: '16px',
-              lineHeight: 1.4 
+              lineHeight: 1.4
             }}
           >
             Pioneering Pure, Safe, and High-Performance Mobile Arcade Games
@@ -84,10 +84,6 @@ export default function AboutSection() {
             <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
               <CheckCircle size={18} color="var(--accent)" style={{ flexShrink: 0 }} />
               <span style={{ color: '#FFF', fontWeight: 700, fontSize: '0.95rem' }}>4+ Classic Mini-Games Included</span>
-            </div>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-              <CheckCircle size={18} color="var(--accent)" style={{ flexShrink: 0 }} />
-              <span style={{ color: '#FFF', fontWeight: 700, fontSize: '0.95rem' }}>COPPA & GDPR Privacy Guaranteed</span>
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
               <CheckCircle size={18} color="var(--accent)" style={{ flexShrink: 0 }} />
